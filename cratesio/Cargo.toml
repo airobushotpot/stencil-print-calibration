@@ -1,0 +1,10 @@
+[package]
+name = "stencil-print-calibration"
+version = "0.1.0"
+edition = "2021"
+description = "Calculate a corrected stencil print size from a measured calibration ruler."
+license = "MIT"
+homepage = "https://tattoostencilmaker.art/tattoo-stencil-printing"
+repository = "https://github.com/airobushotpot/stencil-print-calibration"
+readme = "README.md"
+include = ["src/lib.rs", "README.md", "LICENSE"]

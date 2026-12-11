@@ -1,0 +1,7 @@
+name: stencil_print_calibration
+version: 0.1.0
+description: Calculate a corrected stencil print size from a measured calibration ruler.
+homepage: https://tattoostencilmaker.art/tattoo-stencil-printing
+repository: https://github.com/airobushotpot/stencil-print-calibration
+environment:
+  sdk: '>=3.0.0 <4.0.0'

@@ -1,0 +1,15 @@
+{
+  "name": "airobushotpot/stencil-print-calibration",
+  "description": "Calculate a corrected stencil print size from a measured calibration ruler.",
+  "license": "MIT",
+  "type": "library",
+  "homepage": "https://tattoostencilmaker.art/tattoo-stencil-printing",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "StencilPrint\\": "php/"
+    }
+  }
+}

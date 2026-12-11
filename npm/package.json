@@ -1,0 +1,24 @@
+{
+  "name": "stencil-print-calibration",
+  "version": "0.1.0",
+  "description": "Calculate a corrected stencil print size from a measured calibration ruler.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "homepage": "https://tattoostencilmaker.art/tattoo-stencil-printing",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/airobushotpot/stencil-print-calibration.git",
+    "directory": "npm"
+  }
+}
